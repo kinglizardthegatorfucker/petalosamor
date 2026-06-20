@@ -3,151 +3,337 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andrea y sus encantos de flores</title>
-  <meta name="description" content="Floristería en Colombia. Ramos, arreglos florales, detalles románticos y entregas a domicilio. Andrea y sus encantos de flores." />
+  <title>Andrea y sus encantos de flores · Floristería en Colombia</title>
+  <meta name="description" content="Floristería artesanal en Colombia. Ramos de rosas, girasoles, arreglos románticos, detalles con chocolates y peluches. Entregas a domicilio el mismo día. Pedidos por WhatsApp." />
+  <meta name="theme-color" content="#FFF5F7" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Andrea y sus encantos de flores" />
+  <meta property="og:description" content="Detalles florales hechos a mano para enamorar, celebrar y sorprender. Entregas a domicilio en Colombia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/foto4.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 </head>
 <body>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <span>Entregas a domicilio el mismo día</span>
+    <span class="dot" aria-hidden="true">&#10047;</span>
+    <span>Pedidos personalizados por WhatsApp</span>
+  </div>
+
+  <!-- Header -->
   <header class="header">
-    <nav class="nav">
-      <a class="logo" href="#inicio">🌸 Andrea y sus encantos de flores</a>
+    <nav class="nav" aria-label="Principal">
+      <a class="logo" href="#inicio">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 12c0-2.5 1.8-4.5 4-4.5S20 9.2 20 11.5C20 14 18 15 12 15"/>
+            <path d="M12 12c0-2.5-1.8-4.5-4-4.5S4 9.2 4 11.5C4 14 6 15 12 15"/>
+            <path d="M12 12c2.5 0 4.5-1.8 4.5-4S14.5 3.5 12 3.5"/>
+            <path d="M12 12c-2.5 0-4.5-1.8-4.5-4S9.5 3.5 12 3.5"/>
+            <circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/>
+            <path d="M12 15v5.5"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-script">Andrea</span>
+          <span class="logo-sub">y sus encantos de flores</span>
+        </span>
+      </a>
       <div class="nav-links">
-        <a href="#productos">Productos</a>
+        <a href="#productos">Catálogo</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto">Contacto</a>
+        <a class="nav-cta" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20quiero%20hacer%20un%20pedido%20de%20flores%20%F0%9F%8C%B7" target="_blank" rel="noopener">Pedir ahora</a>
       </div>
     </nav>
   </header>
 
   <main>
+    <!-- Hero -->
     <section id="inicio" class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">Floristería en Colombia</p>
-        <h1>Detalles florales para enamorar, celebrar y sorprender.</h1>
-        <p class="hero-text">Creamos ramos, arreglos y regalos personalizados para cumpleaños, aniversarios, amor, condolencias y momentos especiales.</p>
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="script-eyebrow">Floristería artesanal · Colombia</p>
+        <h1>Flores que dicen<br><em>lo que el corazón calla.</em></h1>
+        <p class="hero-text">Ramos, arreglos y detalles hechos a mano para enamorar, celebrar y sorprender. Cada flor elegida con cuidado, cada entrega hecha con amor.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="https://wa.me/573204568610?text=Hola%20Andrea,%20quiero%20hacer%20un%20pedido%20de%20flores" target="_blank" rel="noopener">Pedir por WhatsApp</a>
-          <a class="btn secondary" href="#productos">Ver productos</a>
+          <a class="btn primary" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20quiero%20hacer%20un%20pedido%20de%20flores%20%F0%9F%8C%B7" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15h-.01c-1.52 0-3.01-.41-4.3-1.18l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.82c0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14-.01-.31-.01-.48-.01a.92.92 0 00-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+            Pedir por WhatsApp
+          </a>
+          <a class="btn secondary" href="#productos">Ver catálogo</a>
         </div>
-      </div>
-      <div class="hero-card">
-        <div class="flower-photo"></div>
-        <div class="floating-card">
-          <strong>Entregas a domicilio</strong>
-          <span>Ramos frescos y personalizados</span>
-        </div>
-      </div>
-    </section>
 
-    <section class="features">
-      <div>
-        <strong>🌹 Ramos personalizados</strong>
-        <p>Diseñados según la ocasión y presupuesto.</p>
-      </div>
-      <div>
-        <strong>🎁 Detalles especiales</strong>
-        <p>Flores, chocolates, globos y tarjetas.</p>
-      </div>
-      <div>
-        <strong>🚚 Entrega local</strong>
-        <p>Servicio a domicilio en tu ciudad.</p>
-      </div>
-    </section>
-
-    <section id="productos" class="section">
-      <p class="eyebrow">Nuestros favoritos</p>
-      <h2>Productos destacados</h2>
-      <div class="products">
-        <article class="product-card">
-          <img class="product-img" src="images/foto1.jpg" alt="Ramo Romántico" />
-          <h3>Ramo Romántico</h3>
-          <p>Rosas rojas, follaje elegante y envoltura premium.</p>
-          <span>Desde $80.000 COP</span>
-        </article>
-        <article class="product-card">
-          <img class="product-img" src="images/foto2.jpg" alt="Arreglo Sorpresa" />
-          <h3>Arreglo Sorpresa</h3>
-          <p>Flores mixtas con colores vivos para cumpleaños o celebraciones.</p>
-          <span>Desde $65.000 COP</span>
-        </article>
-        <article class="product-card">
-          <img class="product-img" src="images/foto3.jpg" alt="Detalle con Chocolates" />
-          <h3>Detalle con Chocolates</h3>
-          <p>Flores frescas, chocolates y tarjeta personalizada.</p>
-          <span>Desde $95.000 COP</span>
-        </article>
-        <article class="product-card">
-          <img class="product-img" src="images/foto4.jpg" alt="Caja de Flores" />
-          <h3>Caja de Flores</h3>
-          <p>Elegante caja con flores seleccionadas y lazo decorativo.</p>
-          <span>Desde $110.000 COP</span>
-        </article>
-        <article class="product-card">
-          <img class="product-img" src="images/foto5.jpg" alt="Girasoles & Amor" />
-          <h3>Girasoles & Amor</h3>
-          <p>Girasoles frescos combinados con flores silvestres.</p>
-          <span>Desde $55.000 COP</span>
-        </article>
-        <article class="product-card">
-          <img class="product-img" src="images/foto6.jpg" alt="Arreglo de Cumpleaños" />
-          <h3>Arreglo de Cumpleaños</h3>
-          <p>Flores coloridas con globo y tarjeta personalizada.</p>
-          <span>Desde $70.000 COP</span>
-        </article>
-      </div>
-    </section>
-
-    <section id="nosotros" class="about">
-      <div>
-        <p class="eyebrow">Hecho con amor</p>
-        <h2>Flores que hablan por ti</h2>
-        <p>Soy <strong>Andrea</strong>, florista apasionada por crear detalles hermosos, frescos y llenos de significado. Cada arreglo lo preparo con cuidado para que tu regalo llegue con emoción y elegancia.</p>
-        <ul>
-          <li>Arreglos para amor y amistad</li>
-          <li>Cumpleaños, aniversarios y eventos</li>
-          <li>Pedidos personalizados por WhatsApp</li>
+        <ul class="hero-trust">
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Flores siempre frescas
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Diseños personalizados
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Entrega el mismo día
+          </li>
         </ul>
       </div>
-      <div class="quote-card">
-        "Una flor puede decir lo que las palabras no alcanzan."
+
+      <div class="hero-card reveal">
+        <div class="hero-frame">
+          <img src="images/foto4.jpg" alt="Ramo de rosas rojas con mariposas doradas y bombones, envuelto en papel negro con lazo rojo" width="810" height="980" fetchpriority="high" decoding="async" />
+        </div>
+        <div class="floating-card">
+          <span class="fc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13l3 3v4h-3"/><path d="M5 19V5h10v7"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="17.5" cy="19" r="1.6"/></svg>
+          </span>
+          <div>
+            <strong>Entregas a domicilio</strong>
+            <span>Ramos frescos, listos en horas</span>
+          </div>
+        </div>
+        <div class="signature" aria-hidden="true">Andrea</div>
       </div>
     </section>
 
-    <section id="contacto" class="contact section">
-      <p class="eyebrow">Haz tu pedido</p>
-      <h2>Contáctanos</h2>
-      <p>Escríbenos por WhatsApp para consultar disponibilidad, precios y entregas.</p>
-      <div class="contact-grid">
-        <a href="https://wa.me/573204568610" target="_blank" rel="noopener">📱 WhatsApp: +57 320 456 8610</a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener">📷 Instagram: @tu_floristeria</a>
-        <span>📍 Av 0 con Calle 5, frente a Animal Center — Colombia</span>
+    <!-- Features -->
+    <section class="features" aria-label="Por qué elegirnos">
+      <div class="feature reveal">
+        <span class="feat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-6-3.5-9-7-9-11a4.5 4.5 0 018.5-2A4.5 4.5 0 0121 10c0 4-3 7.5-9 11z"/></svg>
+        </span>
+        <strong>Ramos personalizados</strong>
+        <p>Diseñados según la ocasión, los colores y tu presupuesto.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13"/><path d="M12 8S10 3 7.5 4 9.5 8 12 8zM12 8s2-5 4.5-4S14.5 8 12 8z"/></svg>
+        </span>
+        <strong>Detalles especiales</strong>
+        <p>Flores con chocolates, peluches, globos y tarjetas dedicadas.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="feat-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13l3 3v4h-3"/><path d="M5 19V5h10v7"/><circle cx="7.5" cy="19" r="1.7"/><circle cx="17.5" cy="19" r="1.7"/></svg>
+        </span>
+        <strong>Entrega local</strong>
+        <p>Servicio a domicilio en tu ciudad, el mismo día de tu pedido.</p>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="productos" class="section">
+      <p class="script-eyebrow center">Nuestro catálogo</p>
+      <h2>Detalles que enamoran</h2>
+      <p class="section-lead">Toca cualquier diseño para pedirlo directo por WhatsApp. También creamos arreglos a tu medida.</p>
+
+      <div class="products">
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%8C%B9%20Me%20encant%C3%B3%20el%20Ramo%20Eterno%20Rojo%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto4.jpg" alt="Ramo de rosas rojas con mariposas doradas, bombones y lazo rojo" width="810" height="980" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Ramo Eterno Rojo</h3>
+            <p>Rosas rojas premium con mariposas doradas y bombones.</p>
+            <span class="price">Desde $110.000 COP</span>
+          </div>
+        </a>
+
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%8C%BB%20Me%20encant%C3%B3%20el%20ramo%20Girasoles%20%26%20Amor%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto1.jpg" alt="Ramo de girasoles con rosas blancas y mariposas" width="1080" height="1142" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Girasoles &amp; Amor</h3>
+            <p>Girasoles radiantes con rosas blancas y mariposas.</p>
+            <span class="price">Desde $85.000 COP</span>
+          </div>
+        </a>
+
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%8C%B7%20Me%20encant%C3%B3%20el%20ramo%20Rosas%20Rosadas%20Deluxe%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto6.jpg" alt="Ramo de rosas rosadas y fucsia con envoltura rosa premium" width="528" height="789" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Rosas Rosadas Deluxe</h3>
+            <p>Rosas rosadas y fucsia con elegante envoltura premium.</p>
+            <span class="price">Desde $90.000 COP</span>
+          </div>
+        </a>
+
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%8E%82%20Me%20encant%C3%B3%20el%20detalle%20de%20Cumplea%C3%B1os%20con%20Peluche%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto3.jpg" alt="Arreglo de rosas rojas y girasoles con peluche y tarjeta de feliz cumpleaños" width="956" height="1124" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Cumpleaños con Peluche</h3>
+            <p>Rosas, girasoles y un tierno peluche con tarjeta.</p>
+            <span class="price">Desde $95.000 COP</span>
+          </div>
+        </a>
+
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%92%9C%20Me%20encant%C3%B3%20el%20ramo%20Lavanda%20Encantada%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto7.jpg" alt="Ramo de rosas lavanda con tarjeta personalizada" width="583" height="800" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Lavanda Encantada</h3>
+            <p>Delicadas rosas lavanda con tarjeta personalizada.</p>
+            <span class="price">Desde $88.000 COP</span>
+          </div>
+        </a>
+
+        <a class="product-card reveal" href="https://wa.me/573204568610?text=Hola%20Andrea%20%F0%9F%8C%B9%20Me%20encant%C3%B3%20el%20Ramo%20Largo%20de%20Rosas%2C%20quisiera%20pedirlo." target="_blank" rel="noopener">
+          <div class="product-media">
+            <img class="product-img" src="images/foto8.jpg" alt="Ramo largo de rosas rojas con tarjeta especial" width="744" height="1322" loading="lazy" decoding="async" />
+            <span class="product-order">Pedir por WhatsApp</span>
+          </div>
+          <div class="product-body">
+            <h3>Ramo Largo de Rosas</h3>
+            <p>Elegante ramo de rosas rojas para mamá o tu gran amor.</p>
+            <span class="price">Desde $100.000 COP</span>
+          </div>
+        </a>
       </div>
 
-      <div class="qr-section">
-        <p class="qr-label">Escanea para escribirnos directo por WhatsApp</p>
-        <div id="qr-code"></div>
-        <p class="qr-name">Andrea y sus encantos de flores</p>
+      <div class="custom-cta reveal">
+        <p>¿Buscas algo único? Cuéntanos tu idea y lo creamos para ti.</p>
+        <a class="btn primary" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20quiero%20un%20arreglo%20personalizado%20%F0%9F%8C%B8" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.96 7.99c-.06-.1-.22-.16-.47-.28-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43z"/></svg>
+          Pedir arreglo personalizado
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="nosotros" class="about">
+      <div class="about-text reveal">
+        <p class="script-eyebrow">Hecho con amor</p>
+        <h2>Hola, soy Andrea</h2>
+        <p>Soy florista por pasión. Creo detalles hermosos, frescos y llenos de significado, y preparo cada arreglo con el mismo cuidado con el que me gustaría recibirlo. Mi propósito es que tu regalo llegue con emoción, elegancia y un pedacito de cariño.</p>
+        <ul class="about-list">
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Arreglos para amor, amistad y aniversarios
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Cumpleaños, eventos y fechas especiales
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            Pedidos personalizados, fáciles por WhatsApp
+          </li>
+        </ul>
+        <a class="btn secondary" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20tus%20flores%20%F0%9F%8C%B7" target="_blank" rel="noopener">Hablar con Andrea</a>
+      </div>
+      <figure class="quote-card reveal">
+        <span class="quote-mark" aria-hidden="true">&#8220;</span>
+        <blockquote>Una flor puede decir lo que las palabras no alcanzan.</blockquote>
+        <figcaption>Andrea &middot; Floristería</figcaption>
+      </figure>
+    </section>
+
+    <!-- Contact -->
+    <section id="contacto" class="contact section">
+      <p class="script-eyebrow center">Haz tu pedido</p>
+      <h2>Hablemos de flores</h2>
+      <p class="section-lead">Escríbenos por WhatsApp para consultar disponibilidad, precios y entregas. Respondemos rápido y con mucho gusto.</p>
+
+      <div class="contact-grid">
+        <a class="contact-item" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%8C%B7" target="_blank" rel="noopener">
+          <span class="contact-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.15c-1.52 0-3.01-.41-4.3-1.18l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.24 0 4.54-3.69 8.24-8.21 8.24z"/></svg>
+          </span>
+          <span class="contact-meta"><strong>WhatsApp</strong><span>+57 320 456 8610</span></span>
+        </a>
+        <a class="contact-item" href="https://instagram.com/" target="_blank" rel="noopener">
+          <span class="contact-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="contact-meta"><strong>Instagram</strong><span>@tu_floristeria</span></span>
+        </a>
+        <div class="contact-item">
+          <span class="contact-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          </span>
+          <span class="contact-meta"><strong>Ubicación</strong><span>Av 0 con Calle 5, frente a Animal Center — Colombia</span></span>
+        </div>
+      </div>
+
+      <div class="qr-section reveal">
+        <div id="qr-code" role="img" aria-label="Código QR para escribir por WhatsApp"></div>
+        <div class="qr-text">
+          <p class="qr-label">Escanea y escríbenos al instante</p>
+          <p class="qr-name">Andrea y sus encantos de flores</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© 2026 Andrea y sus encantos de flores. Todos los derechos reservados.</p>
+    <div class="footer-brand">
+      <span class="logo-script">Andrea</span>
+      <span class="logo-sub">y sus encantos de flores</span>
+    </div>
+    <p>© <span id="year">2026</span> Andrea y sus encantos de flores · Floristería en Colombia. Todos los derechos reservados.</p>
   </footer>
 
+  <!-- Floating WhatsApp button -->
+  <a class="wa-float" href="https://wa.me/573204568610?text=Hola%20Andrea%2C%20quiero%20hacer%20un%20pedido%20de%20flores%20%F0%9F%8C%B7" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm4.52 11.99c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14-.01-.31-.01-.48-.01a.92.92 0 00-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+  </a>
+
   <script>
-    new QRCode(document.getElementById("qr-code"), {
-      text: "https://wa.me/573204568610",
-      width: 160,
-      height: 160,
-      colorDark: "#3f1d2b",
-      colorLight: "#fff0f5",
-      correctLevel: QRCode.CorrectLevel.H
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // QR code
+    window.addEventListener("load", function () {
+      if (window.QRCode) {
+        new QRCode(document.getElementById("qr-code"), {
+          text: "https://wa.me/573204568610",
+          width: 150,
+          height: 150,
+          colorDark: "#5A1F33",
+          colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
     });
+
+    // Scroll reveal (respects reduced-motion)
+    (function () {
+      var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var items = document.querySelectorAll(".reveal");
+      if (prefersReduced || !("IntersectionObserver" in window)) {
+        items.forEach(function (el) { el.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+      items.forEach(function (el) { io.observe(el); });
+    })();
   </script>
 </body>
 </html>
